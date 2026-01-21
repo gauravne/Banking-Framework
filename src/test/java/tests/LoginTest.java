@@ -30,7 +30,7 @@ public class LoginTest extends BaseTest {
 		rp.phone("9043543443");
 		rp.ssn("2534534455");
 		rp.city("pune");
-		rp.username("test45");
+		rp.username("test46");
 		rp.password("admin123");
 		rp.cpassword("admin123");
 		rp.registerbtn();
